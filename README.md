@@ -2,6 +2,10 @@
 
 職業の公開データ（job tag）をもとに、**プルダウンで2つの職業を選ぶと比較結果を表示する** シンプルなWebアプリです。
 
+**公開版：https://job-compare-demo-jp.streamlit.app**
+
+※無料枠のため、12時間アクセスがないと休止します。休止中は画面のボタンを押すと起動します（数十秒）。
+
 | PC | スマホ |
 |---|---|
 | <img src="docs/screenshot.png" alt="PCでの画面" width="560"> | <img src="docs/screenshot-mobile.png" alt="スマホでの画面" width="240"> |
@@ -111,11 +115,13 @@ python scripts/convert.py
 
 ## 実機での動作確認
 
-| 端末 | OS | ブラウザ | プルダウン操作 | 結果の表示 | グラフ | 縦向き | 横向き | URL共有 | CSVダウンロード |
+確認日：2026年12月13日（公開版 https://job-compare-demo-jp.streamlit.app で確認）
+
+| 端末 | OS | ブラウザ | プルダウン操作 | 結果の表示 | グラフ | 縦向き | 横向き | URL共有 | CSVダウンロード（文字化けなし） |
 |---|---|---|---|---|---|---|---|---|---|
-| iPhone | iOS 〇 | Safari | | | | | | | |
-| Galaxy A25 5G | Android 16 | Chrome | | | | | | | |
-| Windows 11 PC | | Chrome | | | | | | | |
+| iPhone | iOS 27.2 | Safari | OK | OK | OK | OK | OK | OK | OK |
+| Galaxy A25 5G | Android 16 | Chrome | OK | OK | OK | OK | OK | OK | OK |
+| Windows 11 PC | Windows 11 | Chrome | OK | OK | OK | OK | OK | OK | OK |
 
 ## 出典
 
