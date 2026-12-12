@@ -2,7 +2,9 @@
 
 職業の公開データ（job tag）をもとに、**プルダウンで2つの職業を選ぶと比較結果を表示する** シンプルなWebアプリです。
 
-![画面イメージ](docs/screenshot.png)
+| PC | スマホ |
+|---|---|
+| <img src="docs/screenshot.png" alt="PCでの画面" width="560"> | <img src="docs/screenshot-mobile.png" alt="スマホでの画面" width="240"> |
 
 ## できること
 
